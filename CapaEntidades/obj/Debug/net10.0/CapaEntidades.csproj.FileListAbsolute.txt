@@ -1,0 +1,11 @@
+C:\Users\orlan\source\repos\RegistroGastosPersonales\CapaEntidades\bin\Debug\net10.0\CapaEntidades.deps.json
+C:\Users\orlan\source\repos\RegistroGastosPersonales\CapaEntidades\bin\Debug\net10.0\CapaEntidades.dll
+C:\Users\orlan\source\repos\RegistroGastosPersonales\CapaEntidades\bin\Debug\net10.0\CapaEntidades.pdb
+C:\Users\orlan\source\repos\RegistroGastosPersonales\CapaEntidades\obj\Debug\net10.0\CapaEntidades.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\orlan\source\repos\RegistroGastosPersonales\CapaEntidades\obj\Debug\net10.0\CapaEntidades.AssemblyInfoInputs.cache
+C:\Users\orlan\source\repos\RegistroGastosPersonales\CapaEntidades\obj\Debug\net10.0\CapaEntidades.AssemblyInfo.cs
+C:\Users\orlan\source\repos\RegistroGastosPersonales\CapaEntidades\obj\Debug\net10.0\CapaEntidades.csproj.CoreCompileInputs.cache
+C:\Users\orlan\source\repos\RegistroGastosPersonales\CapaEntidades\obj\Debug\net10.0\CapaEntidades.dll
+C:\Users\orlan\source\repos\RegistroGastosPersonales\CapaEntidades\obj\Debug\net10.0\refint\CapaEntidades.dll
+C:\Users\orlan\source\repos\RegistroGastosPersonales\CapaEntidades\obj\Debug\net10.0\CapaEntidades.pdb
+C:\Users\orlan\source\repos\RegistroGastosPersonales\CapaEntidades\obj\Debug\net10.0\ref\CapaEntidades.dll

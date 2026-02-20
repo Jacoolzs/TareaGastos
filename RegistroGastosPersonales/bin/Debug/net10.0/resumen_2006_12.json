@@ -1,0 +1,19 @@
+{
+  "Periodo": "2006-12",
+  "TotalGastado": 13000,
+  "CantidadTransacciones": 2,
+  "DetalleGastos": [
+    {
+      "Fecha": "2006-12-10T00:00:00",
+      "Monto": 1000,
+      "Concepto": "Prueba",
+      "Categoria": "Hola"
+    },
+    {
+      "Fecha": "2006-12-10T00:00:00",
+      "Monto": 12000,
+      "Concepto": "hola",
+      "Categoria": "Hola"
+    }
+  ]
+}

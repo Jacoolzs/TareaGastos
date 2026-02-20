@@ -1,0 +1,19 @@
+{
+  "Periodo": "2026-02",
+  "TotalGastado": 3500,
+  "CantidadTransacciones": 2,
+  "DetalleGastos": [
+    {
+      "Fecha": "2026-02-19T00:00:00",
+      "Monto": 2000,
+      "Concepto": "Cena",
+      "Categoria": "Categoria Personal"
+    },
+    {
+      "Fecha": "2026-02-19T00:00:00",
+      "Monto": 1500,
+      "Concepto": "Transporte",
+      "Categoria": "Categoria Extras"
+    }
+  ]
+}
